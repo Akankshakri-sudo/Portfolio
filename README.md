@@ -1,5 +1,7 @@
 # Akanksha Kumari — Software Developer Portfolio
 
+> 🔗 **Live Website:** [https://akankshakri-sudo.github.io/Portfolio/](https://akankshakri-sudo.github.io/Portfolio/)
+
 A developer portfolio website designed for **Akanksha Kumari** to attract Fiverr and freelance clients looking for Python development, backend engineering, REST API development, AI integration, automation, and full-stack software solutions.
 
 ---
